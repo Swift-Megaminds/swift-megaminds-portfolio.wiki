@@ -23,4 +23,4 @@ Therefor when we do `jekyll serve` the site will be loaded on `http://127.0.0.1:
 http://127.0.0.1:4000/swift-megaminds-portfolio/
 ```
 
-Thus when we link assets we need to follow this convention else the assests will be missing
+Thus when we link assets we need to follow this convention else the assests will be missing and will not render properly
